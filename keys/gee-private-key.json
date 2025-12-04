@@ -1,0 +1,13 @@
+{
+    "type": "service_account",
+    "project_id": "citric-sol-480207-h4",
+    "private_key_id": "41dff3c9b6a2cc1315c87adeb6e95735d063b37b",
+    "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDVc6570fADPz9/\n31YBCDiuN9UhK9MS1XDu3DpwoWK0cMbkTPk9Kl/aa11i9amtnps3ZIqKK/n9O5s6\nnw57iGTlF82qvZQ/q2DbXfghbNZwtifh4ZHpY5FkkY97rKXGVWAlMkjF9ZUnMOJH\nov7QuBfL7lsGe5RasjJVg6aJaWUhcXWMCsdb/X7pdLo7LzZ6qRleZOBK9TQsaPpA\nMssWwHlYQrd4lxDcpC7HiVxU+hpnnRy1ZoQHpc4mFVQYvQUSGFI5bN3uNaEG19D6\nSpc6tR9yq6OKMwWRDEmBXNaRKzcgDagtGbYT5c41X+83MSNm/LFslYhs82jWDX6E\nanUyK+llAgMBAAECggEABbiKgiYPzT56OLanKvLp9f1oGHIAv735v2UmqdMhfp2R\nLxhDC9khZYzAHYFhEVaxaUwoDGj+U8OvtuQBct0mex9msz9OhGBXAbokhtzQaIfx\nTLQLgZpaELx4AIQRk13BbG3LFocs/rZoMixTsQtmE+CpDuTsBnxFLhaPtZoeDEXe\nIFdlFjEmZ91U21lYgUu7b2TczSyNAZul8lD4qgOuh2ylIVdIR9WkRs+xv2T4WNWe\n1xctdfu6hVQqvc7/fADFw2Zc3QatVWIqz93raOiIV81q7rWw/KAreYcN5kUoFnD+\n21we5s7PXSOg0mpoUa4CY3tOHTVGrYXmVDRlpeU40QKBgQD/yRJNCL2O9uqZez/P\n/WP/zkEdceEC7wdzt/Z3XHuRHDL9+2NBDGcOKolLMWUENJZ/pBoUzLJ+xG647m+R\nI71QT1hA3biCexLPg/Rl7ld6yGQmokMTCJExOt50FCik53Dk3VbJa8epBPx6+xky\nxZdZDJk2AWqjHOkPIBYh868AOQKBgQDVoYTpu+6+Ub+6xnbRcfCuIYyYgP94aaor\nz7w4eboUTousFSdVObI3gILv0s7pe/nDOMru4P+f+EAQkN8nj5WO0vYv/a6MEGWW\naHUM0H3Q7DDKWb7gMi1mAFBEau34FQnhyxB+xp7QAkL1bkTeLlsPbmLW069D95Ud\n+nxtJNsajQKBgBndWDdn8dsaBsD8YIiEo+8DCTyT/l/Qkd1Wtdp+BJS42EMsf23d\ndjJNhNKQrRlOxAUmL+j4hfghntyeZ7OyfHs5esAca4LuNQm82yLPhhMJXm81qziq\nfhwPSt1MCIwcRyMtapA1kNv7gBhjebnTlylPB9MZM5JI4xw/b12BiampAoGBAJvY\nox/oi/inpplZI2EUICLIMssmgDiVzSD9ATCqDMe3rUkyfWk9F/hJdjwCrBPE76Yt\njk3KMnG/Ju1u4nz30IFLAXJtPKLNa27YcVuR1ddOFyHnasofkOLyo5vl7ginQHhK\nLZRuzXitza9CbFcxthiBzPUvpJKO0Wf3TkJJOtYZAoGAdePc2ZeiN2fUDwcud2Vz\n0qjUEudvTat6akdSwl2izp+BARHeh8wishEBQuB5zpZXgmBo0pU+iV4k3a2aaLfG\nL2JHa/6lKMZH868soLbod/qB+C/UtNzNq1f+jGaybSR8Fv/YqfvbVCatT1SifdhI\nxQZwxiFnHTAbY61xBJqtR7s=\n-----END PRIVATE KEY-----\n",
+    "client_email": "gee-backend-service@citric-sol-480207-h4.iam.gserviceaccount.com",
+    "client_id": "110018463195097475255",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gee-backend-service%40citric-sol-480207-h4.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+}
